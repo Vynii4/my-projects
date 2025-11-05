@@ -1,0 +1,249 @@
+.tittle{
+    padding: 0px 8%;
+    padding-top: 50px;
+    padding-bottom: 15px;
+    font-size: 50px;
+    font-family: 'Super Mario 256', sans-serif;
+    color: rgb(255, 254, 228);
+    animation: fadeInLeft 0.8s ease-out;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.tittle-span{
+    font-family: 'Super Mario 256', sans-serif;
+    color: rgb(165, 0, 0);
+    font-size: 60px;
+    font-style: oblique;
+    letter-spacing: 5px;
+    display: inline-block;
+    animation: bounce 1s ease-out 0.3s, glow 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 5px rgba(165, 0, 0, 0.5);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(165, 0, 0, 0.8), 0 0 30px rgba(255, 0, 0, 0.6);
+    }
+}
+
+.paragraphs{
+    padding: 1px 8%;
+    color: rgb(216, 216, 216);
+    padding-right: 45%;
+    animation: fadeIn 1s ease-out 0.5s backwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/*botões*/
+
+.div-left-btns{
+    display: flex;
+    gap: 15px;
+    padding: 1px 8%;
+    padding-top: 10px;
+    animation: slideUp 0.8s ease-out 0.7s backwards;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.div-left-btn{
+    background-color: rgb(238, 238, 0);
+    border-radius: 15px;
+    text-decoration: none;
+    color: rgb(15, 15, 15);
+    font-weight: 400;
+    padding-block: 4px;
+    padding-inline: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.div-left-btn::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.div-left-btn:hover::before{
+    width: 300px;
+    height: 300px;
+}
+
+.div-left-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(238, 238, 0, 0.4);
+}
+
+.div-left-btn:active{
+    transform: translateY(-1px);
+}
+
+#btn-cardapio{
+    background-color: yellow;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(255, 255, 0, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 255, 0, 0.6);
+    }
+}
+
+.phone-btn{
+    background: transparent;
+    border: none;
+    font-weight: 450;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.phone-btn:hover{
+    transform: scale(1.1);
+}
+
+.phone-btn i {
+    background-color: white;
+    padding-inline: 8px;
+    padding-block: 6px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.phone-btn:hover i {
+    background-color: rgb(238, 238, 0);
+    transform: rotate(15deg);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.social-media{
+    font-size: 22px;
+    padding: 1px 8%;
+    padding-top: 15px;
+    display: flex;
+    gap: 10px;
+    opacity: 0.6;
+    animation: fadeIn 1s ease-out 0.9s backwards;
+}
+
+.social-media a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-media a::before{
+    content: '';
+    position: absolute;
+    inset: -5px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: -1;
+}
+
+.social-media a:hover::before{
+    opacity: 1;
+}
+
+.social-media a:hover{
+    opacity: 1;
+    transform: translateY(-5px) scale(1.2);
+    color: rgb(238, 238, 0);
+    filter: drop-shadow(0 0 10px rgba(238, 238, 0, 0.5));
+}
+
+.social-media a:nth-child(1):hover{
+    color: #25D366; /* WhatsApp verde */
+}
+
+.social-media a:nth-child(2):hover{
+    color: #E4405F; /* Instagram rosa */
+}
+
+@media (max-width: 570px) {
+    
+    .tittle{
+        font-size: 35px;
+        text-align: center;
+    }
+    .tittle-span{
+        font-size: 45px;
+    }
+
+    .paragraphs{
+        text-align: center;
+        padding-right: 15px;
+    }
+    .div-left-btns{
+        padding-left: 10%;
+        font-size: 10px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    #btn-cardapio{
+        font-size: 15px;
+    }
+
+    .phone-btn i {
+        background: none;
+    }
+
+    .social-media {
+        margin-left: 33%;
+    }
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/home.css">
+    <link rel="stylesheet" href="style/menu.css">
+    <title>Hamburgueria do Mario</title>
+    <link rel="icon" type="img/x-icon" href="assets/originalImage.png">
+</head>
+<body>
+
+    <!--video de fundo-->
+    <div id="background">
+        <video loop autoplay muted>
+            <source src="assets/background-video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!--nav-->
+    <header>
+
+        <nav class="nav">
+
+            <img class="img-header" src="assets/originalImage.png" alt="Mario">
+
+            <ul class="nav__ul">
+                <li class="nav__li active" ><i class="fa-solid fa-house"></i>  <a class="nav__a" href="#">inicio</a></li>
+                <li class="nav__li"><i class="fa-solid fa-rectangle-list"></i>  <a class="nav__a" href="">cardápio</a></li>
+                <button class="btn" id="btn2"><i class="fa-solid fa-cart-shopping"></i><a href="tel:+55 82 98212-0701">Peça Aqui!</a>
+                </button>
+            </ul>
+            <button class="btn"><i class="fa-solid fa-cart-shopping"></i><a href="tel:+55 82 98212-0701" class="btn">Peça Aqui!</a>
+            </button>
+            <!--fim do menu-->
+
+            <!--menu mobile--> 
+            <button class="mobile-btn"> <!--mobile button-->
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="main"> 
+
+        <section class="home"><!--INICIO DA PAGINA-->
+            <div class="div-left">
+                <h1 class="tittle">
+                    HAMBURGUERIA DO <span class="tittle-span">MARIO</span>
+                </h1>
+
+                <div class="paragraphs">
+                    Nossa hamburgueria é o ponto de encontro perfeito para quem busca sabor e qualidade.
+                    Com ingredientes frescos, carnes suculentas e acompanhamentos artesanais com uma
+                    experiência gastronômica única em cada mordida. Além dos clássicos, nosso cardapio
+                    inclui opções criativas que agradam todos os paladares, Aqui o hambúrguer é levado
+                    a outo nível!
+                </div>
+                <div class="div-left-btns">
+                    <a href="#" class="div-left-btn" id="btn-cardapio">Ver Cardápio</a>
+                    <a href="tel:+55 82 98212-0701" class="div-left-btn">
+                        <button class="phone-btn">
+                            <i class="fa-solid fa-phone"></i> 55+ (82) 98212-0701
+                        </button>
+                    </a>
+                </div>
+                <div class="social-media">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/hamburgueria_do_mario?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="div-right">
+
+            </div>
+        </section>
+
+        <section class="cardapio"> <!--cardapio-->
+            <h2 class="tittle-cardapio">Cardápio</h2>
+            <h3 class="sub-tittle-cardapio">Nossos pratos especiais</h3>
+            <h3 class="tittle-sanduiches">Sanduiches</h3>
+
+            <div class="sanduiches">
+
+                <!--sanduiche 1-->
+                <div class="sanduiche">
+                    <img src="assets/X Egg duplo_ Carne bovina_.jpeg" alt="DuploBurguer" class="sanduiche-image">
+                    <br>
+                    <span class="img-ilustration">imagem ilustrativa</span>
+                    
+                    <h3 class="tittle-sanduiche">
+                        Duplo Burguer
+                    </h3>
+    
+                    <p class="sanduiche-description">
+                        pão, 2 hamburguer's caseiro, 2 queijos, 2 ovos, 2 presuntos, bacon, catupiry, tomate, alface, molho de oregano.
+                    </p>
+                    <div class="sanduiche-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="sanduiche-price">
+                        <button class="btn-shop">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                        <h4>R$22.99</h4>
+                    </div>
+
+                </div>
+
+                <!--sanduiche 2-->
+
+                <div class="sanduiche">
+                    <img src="assets/Receitas de hambúrguer caseiro.jpeg" alt="DuploBurguer" class="sanduiche-image">
+                    <br>
+                    <span class="img-ilustration">imagem ilustrativa</span>
+                    
+                    <h3 class="tittle-sanduiche">
+                        Americano
+                    </h3>
+    
+                    <p class="sanduiche-description">
+                        pão, ovo, queijo, presunto, tomate, alface e molho de oregano.
+                    </p>
+                    <div class="sanduiche-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="sanduiche-price2">
+                        <button class="btn-shop">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                        <h4>R$11.99</h4>
+                    </div>
+
+                </div>
+
+                <!--sanduiche 3-->
+
+                <div class="sanduiche">
+                    <img src="assets/bacon.jpeg" alt="DuploBurguer" class="sanduiche-image">
+                    <br>
+                    <span class="img-ilustration">imagem ilustrativa</span>
+                    
+                    <h3 class="tittle-sanduiche">
+                        X-Bacon
+                    </h3>
+    
+                    <p class="sanduiche-description">
+                        pão, hamburguer caseiro, queijo, presunto, bacon, tomate, alface, molho de oregano.
+                    </p>
+                    <div class="sanduiche-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="sanduiche-price3">
+                        <button class="btn-shop">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                        <h4>R$15.99</h4>
+                    </div>
+
+                </div>
+
+                <!--sanduiche 4-->
+
+                <div class="sanduiche">
+                    <img src="assets/egg bacon.jpeg" alt="DuploBurguer" class="sanduiche-image">
+                    <br>
+                    <span class="img-ilustration">imagem ilustrativa</span>
+                    
+                    <h3 class="tittle-sanduiche">
+                        X-Egg Bacon
+                    </h3>
+    
+                    <p class="sanduiche-description">
+                        pão, hamburguer caseiro, ovo, queijo, presunto, 
+                        bacon, alface, tomate, molho de oregano.
+                    </p>
+                    <div class="sanduiche-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="sanduiche-price4">
+                        <button class="btn-shop">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                        <h4>R$16.99</h4>
+                    </div>
+
+                </div>
+
+            </div>
+            <div>
+                <section></section>
+            </div>
+
+        </section>
+
+    </main>
+    
+    <script src="script/script.js"></script>
+</body>
+</html>

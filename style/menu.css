@@ -1,0 +1,300 @@
+.cardapio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 158vh;
+    padding: 40px 20px;
+}
+
+.tittle-sanduiches{
+    margin-top: 100px;
+    font-size: 45px;
+    color: rgb(222, 162, 43);
+    animation: fadeInDown 0.8s ease-out;
+    text-align: center;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sanduiches{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 32px;
+    padding: 25px;
+    flex-wrap: wrap;
+}
+
+.sanduiche{
+    background: linear-gradient(145deg, rgba(40, 35, 30, 0.95), rgba(25, 20, 18, 0.95));
+    border-radius: 25px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid rgba(139, 101, 71, 0.4);
+    backdrop-filter: blur(10px);
+    animation: fadeInUp 0.6s ease-out backwards;
+    max-width: 280px;
+}
+
+.sanduiche:nth-child(1) { animation-delay: 0.1s; }
+.sanduiche:nth-child(2) { animation-delay: 0.2s; }
+.sanduiche:nth-child(3) { animation-delay: 0.3s; }
+.sanduiche:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sanduiche::before{
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(139, 101, 71, 0.1), transparent);
+    transform: rotate(45deg);
+    transition: all 0.6s ease;
+}
+
+.sanduiche:hover::before{
+    left: 100%;
+}
+
+.sanduiche:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(139, 101, 71, 0.4);
+    border-color: rgba(139, 101, 71, 0.6);
+}
+
+.sanduiche-image{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 10px auto 15px auto;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.sanduiche:hover .sanduiche-image{
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 12px 30px rgba(139, 101, 71, 0.4);
+}
+
+.img-ilustration{
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.tittle-sanduiche{
+    font-size: 28px;
+    margin: 15px 0 10px 0;
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.sanduiche-description{
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.6;
+    margin: 12px 0;
+    min-height: 60px;
+}
+
+.sanduiche-rate{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 8px 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 215, 0, 0.6);
+    border-radius: 25px;
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.sanduiche-rate i{
+    color: rgb(255, 215, 0);
+}
+
+/* Simplificando todos os preços em uma única classe */
+.sanduiche-price,
+.sanduiche-price2,
+.sanduiche-price3,
+.sanduiche-price4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.sanduiche-price:hover,
+.sanduiche-price2:hover,
+.sanduiche-price3:hover,
+.sanduiche-price4:hover{
+    background: rgba(0, 0, 0, 0.5);
+    transform: scale(1.03);
+}
+
+.sanduiche-price i,
+.sanduiche-price2 i,
+.sanduiche-price3 i,
+.sanduiche-price4 i {
+    color: rgb(218, 165, 32);
+    font-size: 28px;
+    transition: transform 0.3s ease;
+    filter: drop-shadow(0 2px 5px rgba(218, 165, 32, 0.5));
+}
+
+.sanduiche-price span,
+.sanduiche-price2 span,
+.sanduiche-price3 span,
+.sanduiche-price4 span {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.sanduiche-price button,
+.sanduiche-price2 button,
+.sanduiche-price3 button,
+.sanduiche-price4 button {
+    background: linear-gradient(135deg, rgb(218, 165, 32), rgb(184, 134, 11));
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(218, 165, 32, 0.4);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.sanduiche-price button:hover,
+.sanduiche-price2 button:hover,
+.sanduiche-price3 button:hover,
+.sanduiche-price4 button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(218, 165, 32, 0.6);
+    background: linear-gradient(135deg, rgb(255, 215, 0), rgb(218, 165, 32));
+}
+
+.sanduiche-price button:active,
+.sanduiche-price2 button:active,
+.sanduiche-price3 button:active,
+.sanduiche-price4 button:active {
+    transform: translateY(-1px);
+}
+
+.sanduiche-price i:hover,
+.sanduiche-price2 i:hover,
+.sanduiche-price3 i:hover,
+.sanduiche-price4 i:hover {
+    transform: rotate(360deg) scale(1.15);
+}
+
+@media (max-width: 1150px) {
+    .sanduiches{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sanduiche{
+        width: calc(50% - 24px);
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px){
+    .tittle-sanduiches{
+        font-size: 35px;
+        margin-top: 60px;
+    }
+
+    .sanduiche{
+        width: calc(100% - 20px);
+        max-width: 400px;
+    }
+
+    .sanduiches{
+        padding: 15px;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 560px){
+    .cardapio{
+        padding: 20px 10px;
+    }
+
+    .tittle-sanduiches{
+        font-size: 30px;
+        margin-top: 40px;
+    }
+
+    .sanduiche{
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .sanduiche-image{
+        width: 180px;
+        height: 180px;
+    }
+
+    .tittle-sanduiche{
+        font-size: 24px;
+    }
+
+    .sanduiche-description{
+        font-size: 12px;
+        min-height: auto;
+    }
+
+    .sanduiche-rate{
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+
+    .sanduiche-price span,
+    .sanduiche-price2 span,
+    .sanduiche-price3 span,
+    .sanduiche-price4 span {
+        font-size: 18px;
+    }
+}
